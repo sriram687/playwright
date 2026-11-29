@@ -39,4 +39,3 @@ test-results
 playwright.env
 /firefox/
 .playwright/
-config.bat
